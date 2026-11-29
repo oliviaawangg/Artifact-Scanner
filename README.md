@@ -35,3 +35,6 @@ The models were evaluated on a hold-out test set to measure generalizability:
 - Train on a real Deepfake dataset (ex. FaceForensics++) rather than simulated anomalies.
 - Implement Grad-CAM to visualize which pixels the CNN is using to make decisions.
 - Deploy the model as a web app using Streamlit for real-time image uploads.
+
+<img width="647" height="582" alt="image" src="https://github.com/user-attachments/assets/cc32490b-53c5-48bc-9975-e29a326dc9a9" />
+
